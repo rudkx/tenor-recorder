@@ -3,6 +3,1134 @@ version = 0
 name = 'tenor recorder'
 
 [[key-zones]]
+pitch = 26
+key-center = 62.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 18726
+loop-end = 136064
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 78248
+loop-end = 182363
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 45706
+loop-end = 156051
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 27
+key-center = 63.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 17675
+loop-end = 128427
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 73857
+loop-end = 172128
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 43141
+loop-end = 147293
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 28
+key-center = 64.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 32484
+loop-end = 157278
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 22757
+loop-end = 95122
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 102465
+loop-end = 173092
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 29
+key-center = 65.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'Forward'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-065-f4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 37168
+loop-end = 91447
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 30
+key-center = 66.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 91476
+loop-end = 131960
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 55192
+loop-end = 163230
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 116732
+loop-end = 157332
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r4.wav'
+loop-mode = 'Forward'
+loop-start = 68690
+loop-end = 155812
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 31
+key-center = 67.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 65162
+loop-end = 190894
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 32235
+loop-end = 144570
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 26464
+loop-end = 129240
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 32
+key-center = 68.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 61505
+loop-end = 180180
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 30426
+loop-end = 136456
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 24979
+loop-end = 121986
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 33
+key-center = 69.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 72662
+loop-end = 157569
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 24552
+loop-end = 130771
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 39914
+loop-end = 131001
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r4.wav'
+loop-mode = 'Forward'
+loop-start = 36019
+loop-end = 67434
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 34
+key-center = 70.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 124637
+loop-end = 196525
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 22600
+loop-end = 128885
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 102884
+loop-end = 124300
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 35
+key-center = 71.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 116557
+loop-end = 159036
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 20637
+loop-end = 145830
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 26409
+loop-end = 69364
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 36
+key-center = 72.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 57238
+loop-end = 175373
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 94023
+loop-end = 154399
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 88088
+loop-end = 151816
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 37
+key-center = 73.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-073-c#5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 83887
+loop-end = 116705
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-073-c#5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 101273
+loop-end = 125085
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 38
+key-center = 62.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 18726
+loop-end = 136064
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 78248
+loop-end = 182363
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 45706
+loop-end = 156051
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 39
+key-center = 63.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 17675
+loop-end = 128427
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 73857
+loop-end = 172128
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 43141
+loop-end = 147293
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 40
+key-center = 64.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 32484
+loop-end = 157278
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 22757
+loop-end = 95122
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 102465
+loop-end = 173092
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 41
+key-center = 65.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'Forward'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-065-f4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 37168
+loop-end = 91447
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 42
+key-center = 66.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 91476
+loop-end = 131960
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 55192
+loop-end = 163230
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 116732
+loop-end = 157332
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r4.wav'
+loop-mode = 'Forward'
+loop-start = 68690
+loop-end = 155812
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 43
+key-center = 67.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 65162
+loop-end = 190894
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 32235
+loop-end = 144570
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 26464
+loop-end = 129240
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 44
+key-center = 68.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 61505
+loop-end = 180180
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 30426
+loop-end = 136456
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 24979
+loop-end = 121986
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 45
+key-center = 69.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 72662
+loop-end = 157569
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 24552
+loop-end = 130771
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 39914
+loop-end = 131001
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r4.wav'
+loop-mode = 'Forward'
+loop-start = 36019
+loop-end = 67434
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 46
+key-center = 70.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 124637
+loop-end = 196525
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 22600
+loop-end = 128885
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 102884
+loop-end = 124300
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 47
+key-center = 71.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 116557
+loop-end = 159036
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 20637
+loop-end = 145830
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 26409
+loop-end = 69364
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 48
+key-center = 72.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 57238
+loop-end = 175373
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 94023
+loop-end = 154399
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 88088
+loop-end = 151816
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 49
+key-center = 73.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-073-c#5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 83887
+loop-end = 116705
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-073-c#5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 101273
+loop-end = 125085
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 50
+key-center = 62.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 18726
+loop-end = 136064
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 78248
+loop-end = 182363
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-062-d4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 45706
+loop-end = 156051
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 51
+key-center = 63.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 17675
+loop-end = 128427
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 73857
+loop-end = 172128
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-063-d#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 43141
+loop-end = 147293
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 52
+key-center = 64.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 32484
+loop-end = 157278
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 22757
+loop-end = 95122
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-064-e4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 102465
+loop-end = 173092
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 53
+key-center = 65.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'Forward'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-065-f4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 37168
+loop-end = 91447
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 54
+key-center = 66.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 91476
+loop-end = 131960
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 55192
+loop-end = 163230
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 116732
+loop-end = 157332
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-066-f#4-r4.wav'
+loop-mode = 'Forward'
+loop-start = 68690
+loop-end = 155812
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 55
+key-center = 67.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 65162
+loop-end = 190894
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 32235
+loop-end = 144570
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-067-g4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 26464
+loop-end = 129240
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 56
+key-center = 68.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 61505
+loop-end = 180180
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 30426
+loop-end = 136456
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-068-g#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 24979
+loop-end = 121986
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 57
+key-center = 69.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 72662
+loop-end = 157569
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 24552
+loop-end = 130771
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 39914
+loop-end = 131001
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-069-a4-r4.wav'
+loop-mode = 'Forward'
+loop-start = 36019
+loop-end = 67434
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 58
+key-center = 70.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 124637
+loop-end = 196525
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 22600
+loop-end = 128885
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-070-a#4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 102884
+loop-end = 124300
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 59
+key-center = 71.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r1.wav'
+loop-mode = 'Forward'
+loop-start = 116557
+loop-end = 159036
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r2.wav'
+loop-mode = 'Forward'
+loop-start = 20637
+loop-end = 145830
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-071-b4-r3.wav'
+loop-mode = 'Forward'
+loop-start = 26409
+loop-end = 69364
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 60
+key-center = 72.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 57238
+loop-end = 175373
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 94023
+loop-end = 154399
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-072-c5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 88088
+loop-end = 151816
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 61
+key-center = 73.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-073-c#5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 83887
+loop-end = 116705
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-073-c#5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 101273
+loop-end = 125085
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
 pitch = 62
 key-center = 62.0
 
@@ -13,21 +1141,13 @@ strategy = 'RandomNoRepeat'
 [[key-zones.velocity-layers.sample-slots]]
 sample = 'tenor recorder-000-062-d4-r1.wav'
 loop-mode = 'Forward'
-loop-start = 78529
-loop-end = 187224
-loop-crossfade = 480
-keep-looping-on-release = true
-
-[[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-062-d4-r2.wav'
-loop-mode = 'Forward'
 loop-start = 18726
 loop-end = 136064
 loop-crossfade = 480
 keep-looping-on-release = true
 
 [[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-062-d4-r3.wav'
+sample = 'tenor recorder-000-062-d4-r2.wav'
 loop-mode = 'Forward'
 loop-start = 78248
 loop-end = 182363
@@ -35,7 +1155,7 @@ loop-crossfade = 480
 keep-looping-on-release = true
 
 [[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-062-d4-r4.wav'
+sample = 'tenor recorder-000-062-d4-r3.wav'
 loop-mode = 'Forward'
 loop-start = 45706
 loop-end = 156051
@@ -53,21 +1173,13 @@ strategy = 'RandomNoRepeat'
 [[key-zones.velocity-layers.sample-slots]]
 sample = 'tenor recorder-000-063-d#4-r1.wav'
 loop-mode = 'Forward'
-loop-start = 74122
-loop-end = 176716
-loop-crossfade = 480
-keep-looping-on-release = true
-
-[[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-063-d#4-r2.wav'
-loop-mode = 'Forward'
 loop-start = 17675
 loop-end = 128427
 loop-crossfade = 480
 keep-looping-on-release = true
 
 [[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-063-d#4-r3.wav'
+sample = 'tenor recorder-000-063-d#4-r2.wav'
 loop-mode = 'Forward'
 loop-start = 73857
 loop-end = 172128
@@ -75,7 +1187,7 @@ loop-crossfade = 480
 keep-looping-on-release = true
 
 [[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-063-d#4-r4.wav'
+sample = 'tenor recorder-000-063-d#4-r3.wav'
 loop-mode = 'Forward'
 loop-start = 43141
 loop-end = 147293
@@ -405,21 +1517,13 @@ strategy = 'RandomNoRepeat'
 [[key-zones.velocity-layers.sample-slots]]
 sample = 'tenor recorder-000-074-d5-r1.wav'
 loop-mode = 'Forward'
-loop-start = 39264
-loop-end = 93611
-loop-crossfade = 480
-keep-looping-on-release = true
-
-[[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-074-d5-r2.wav'
-loop-mode = 'Forward'
 loop-start = 9362
 loop-end = 68030
 loop-crossfade = 480
 keep-looping-on-release = true
 
 [[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-074-d5-r3.wav'
+sample = 'tenor recorder-000-074-d5-r2.wav'
 loop-mode = 'Forward'
 loop-start = 39125
 loop-end = 91182
@@ -427,7 +1531,7 @@ loop-crossfade = 480
 keep-looping-on-release = true
 
 [[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-074-d5-r4.wav'
+sample = 'tenor recorder-000-074-d5-r3.wav'
 loop-mode = 'Forward'
 loop-start = 22853
 loop-end = 78026
@@ -445,21 +1549,13 @@ strategy = 'RandomNoRepeat'
 [[key-zones.velocity-layers.sample-slots]]
 sample = 'tenor recorder-000-075-d#5-r1.wav'
 loop-mode = 'Forward'
-loop-start = 37061
-loop-end = 88358
-loop-crossfade = 480
-keep-looping-on-release = true
-
-[[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-075-d#5-r2.wav'
-loop-mode = 'Forward'
 loop-start = 8837
 loop-end = 64213
 loop-crossfade = 480
 keep-looping-on-release = true
 
 [[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-075-d#5-r3.wav'
+sample = 'tenor recorder-000-075-d#5-r2.wav'
 loop-mode = 'Forward'
 loop-start = 36928
 loop-end = 86063
@@ -467,7 +1563,7 @@ loop-crossfade = 480
 keep-looping-on-release = true
 
 [[key-zones.velocity-layers.sample-slots]]
-sample = 'tenor recorder-000-075-d#5-r4.wav'
+sample = 'tenor recorder-000-075-d#5-r3.wav'
 loop-mode = 'Forward'
 loop-start = 21570
 loop-end = 73646
@@ -764,6 +1860,382 @@ keep-looping-on-release = true
 
 [[key-zones]]
 pitch = 85
+key-center = 85.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-085-c#6-r1.wav'
+loop-mode = 'Forward'
+loop-start = 41944
+loop-end = 58353
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-085-c#6-r2.wav'
+loop-mode = 'Forward'
+loop-start = 50637
+loop-end = 62543
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 86
+key-center = 74.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-074-d5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 9362
+loop-end = 68030
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-074-d5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 39125
+loop-end = 91182
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-074-d5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 22853
+loop-end = 78026
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 87
+key-center = 75.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-075-d#5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 8837
+loop-end = 64213
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-075-d#5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 36928
+loop-end = 86063
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-075-d#5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 21570
+loop-end = 73646
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 88
+key-center = 76.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-076-e5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 16242
+loop-end = 78640
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-076-e5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 11378
+loop-end = 47561
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-076-e5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 51232
+loop-end = 86545
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 89
+key-center = 77.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'Forward'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-077-f5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 18584
+loop-end = 45724
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 90
+key-center = 78.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-078-f#5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 45737
+loop-end = 65979
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-078-f#5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 27596
+loop-end = 81615
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-078-f#5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 58365
+loop-end = 78665
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-078-f#5-r4.wav'
+loop-mode = 'Forward'
+loop-start = 34344
+loop-end = 77905
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 91
+key-center = 79.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-079-g5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 32582
+loop-end = 95448
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-079-g5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 16117
+loop-end = 72284
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-079-g5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 13232
+loop-end = 64619
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 92
+key-center = 80.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-080-g#5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 30752
+loop-end = 90090
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-080-g#5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 15212
+loop-end = 68227
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-080-g#5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 12489
+loop-end = 60992
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 93
+key-center = 81.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-081-a5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 36331
+loop-end = 78785
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-081-a5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 12276
+loop-end = 65385
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-081-a5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 19957
+loop-end = 65500
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-081-a5-r4.wav'
+loop-mode = 'Forward'
+loop-start = 18010
+loop-end = 33718
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 94
+key-center = 82.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-082-a#5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 62319
+loop-end = 98263
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-082-a#5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 11300
+loop-end = 64443
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-082-a#5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 51441
+loop-end = 62149
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 95
+key-center = 83.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-083-b5-r1.wav'
+loop-mode = 'Forward'
+loop-start = 58279
+loop-end = 79518
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-083-b5-r2.wav'
+loop-mode = 'Forward'
+loop-start = 10318
+loop-end = 72914
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-083-b5-r3.wav'
+loop-mode = 'Forward'
+loop-start = 13204
+loop-end = 34681
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 96
+key-center = 84.0
+
+[[key-zones.velocity-layers]]
+velocity = 0.49411765
+strategy = 'RandomNoRepeat'
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-084-c6-r1.wav'
+loop-mode = 'Forward'
+loop-start = 28619
+loop-end = 87686
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-084-c6-r2.wav'
+loop-mode = 'Forward'
+loop-start = 47012
+loop-end = 77200
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones.velocity-layers.sample-slots]]
+sample = 'tenor recorder-000-084-c6-r3.wav'
+loop-mode = 'Forward'
+loop-start = 44044
+loop-end = 75908
+loop-crossfade = 480
+keep-looping-on-release = true
+
+[[key-zones]]
+pitch = 97
 key-center = 85.0
 
 [[key-zones.velocity-layers]]
